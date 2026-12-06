@@ -1,0 +1,83 @@
+{
+  "number_of_slots": 16,
+  "horizon_size": 32,
+  "bwd_steps": 25,
+  "fwd_steps": 6,
+  "subgoal_conditioning": "predicted",
+  "slot_memory": "window",
+  "train_rotation": false,
+  "legacy_subgoal_gate": null,
+  "adapter_dir": "adapter",
+  "stage2_checkpoint": "slots/object_centric_bwd25_fwd6.safetensors",
+  "stage3_checkpoint": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+  "interaction_cache": "assets/cnt_text_embeddings.pt",
+  "policy_phase": "predicted",
+  "base_model": "openvla/openvla-7b",
+  "files": [
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 12660,
+      "sha256": "90d6ca10c9c382d0b3a5e263c2e124ffb50a59e1ec131ff38df18e6ee6aee284"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 162289576,
+      "sha256": "492e2cd0e2d31b7b3c2a4ef7398e791b6dd7182fda8525259ba392f73ecb4bf3"
+    },
+    {
+      "path": "adapter/added_tokens.json",
+      "bytes": 21,
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    {
+      "path": "adapter/dataset_statistics.json",
+      "bytes": 1994,
+      "sha256": "1e5bbe6b1cff5b334706c82248dc06baaa2c551170c0b38cc5b7d2aecb79a5c2"
+    },
+    {
+      "path": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+      "bytes": 962220392,
+      "sha256": "a0a2241e763b00db1d257533d959be9fb8118862788cc870a460dafd76b16738"
+    },
+    {
+      "path": "adapter/preprocessor_config.json",
+      "bytes": 1690,
+      "sha256": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214"
+    },
+    {
+      "path": "adapter/special_tokens_map.json",
+      "bytes": 552,
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    {
+      "path": "adapter/tokenizer.json",
+      "bytes": 1842976,
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    {
+      "path": "adapter/tokenizer.model",
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    {
+      "path": "adapter/tokenizer_config.json",
+      "bytes": 1212,
+      "sha256": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+    },
+    {
+      "path": "slots/object_centric_bwd25_fwd6.safetensors",
+      "bytes": 196170912,
+      "sha256": "fd388c0516365be606d7e275c64d8b7caf06dc982d4c4f5671ea7ce4bcfbcdd7"
+    },
+    {
+      "path": "assets/cnt_text_embeddings.pt",
+      "bytes": 23199,
+      "sha256": "9e22236d67a4879a66338a1ab4db696170c2e18f515c436227f9c2c83dd65206"
+    }
+  ],
+  "provenance": {
+    "kind": "exact_officially_evaluated_learned_subgoal_artifacts",
+    "foundation_revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+    "training_completion_not_reverified": true
+  }
+}

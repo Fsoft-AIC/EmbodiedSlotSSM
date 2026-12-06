@@ -1,0 +1,83 @@
+{
+  "number_of_slots": 16,
+  "horizon_size": 32,
+  "bwd_steps": 25,
+  "fwd_steps": 6,
+  "subgoal_conditioning": "neutral",
+  "slot_memory": "window",
+  "train_rotation": false,
+  "legacy_subgoal_gate": null,
+  "adapter_dir": "adapter",
+  "stage2_checkpoint": "slots/slotssm_stage2_bwd25_fwd6.safetensors",
+  "stage3_checkpoint": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+  "interaction_cache": "assets/cnt_text_embeddings.pt",
+  "policy_phase": "neutral",
+  "base_model": "openvla/openvla-7b",
+  "files": [
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 12754,
+      "sha256": "de41b0018581e47d30cd2ffa91d140b57e9da3d0df1db0ba3229800f22b60373"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 162289576,
+      "sha256": "e6d1aa6d3aa8dc290eb02e503c546c7bec17c8e2da0210aeba81de996cd9ce46"
+    },
+    {
+      "path": "adapter/added_tokens.json",
+      "bytes": 21,
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    {
+      "path": "adapter/dataset_statistics.json",
+      "bytes": 1994,
+      "sha256": "1e5bbe6b1cff5b334706c82248dc06baaa2c551170c0b38cc5b7d2aecb79a5c2"
+    },
+    {
+      "path": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+      "bytes": 962220392,
+      "sha256": "feefc9bc93df6e891c3151b4319e875f93bf544bf819bd783333ec44c15bf315"
+    },
+    {
+      "path": "adapter/preprocessor_config.json",
+      "bytes": 1650,
+      "sha256": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da"
+    },
+    {
+      "path": "adapter/special_tokens_map.json",
+      "bytes": 552,
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    {
+      "path": "adapter/tokenizer.json",
+      "bytes": 1842976,
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    {
+      "path": "adapter/tokenizer.model",
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    {
+      "path": "adapter/tokenizer_config.json",
+      "bytes": 1192,
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+    },
+    {
+      "path": "slots/slotssm_stage2_bwd25_fwd6.safetensors",
+      "bytes": 196170912,
+      "sha256": "fd388c0516365be606d7e275c64d8b7caf06dc982d4c4f5671ea7ce4bcfbcdd7"
+    },
+    {
+      "path": "assets/cnt_text_embeddings.pt",
+      "bytes": 23199,
+      "sha256": "9e22236d67a4879a66338a1ab4db696170c2e18f515c436227f9c2c83dd65206"
+    }
+  ],
+  "provenance": {
+    "kind": "verified_20000_step_no_subgoal_artifacts",
+    "training_config_sha256": "ad969afc79df38b5ce5b3e1ea6c73de475905b6f604da07eeba924375140964c",
+    "foundation_revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f"
+  }
+}

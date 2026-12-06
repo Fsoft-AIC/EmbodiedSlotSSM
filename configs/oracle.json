@@ -1,0 +1,84 @@
+{
+  "number_of_slots": 16,
+  "horizon_size": 32,
+  "bwd_steps": 25,
+  "fwd_steps": 6,
+  "subgoal_conditioning": "oracle",
+  "slot_memory": "window",
+  "train_rotation": false,
+  "legacy_subgoal_gate": 1.0,
+  "adapter_dir": "adapter",
+  "stage2_checkpoint": "slots/object_centric_bwd25_fwd6.safetensors",
+  "stage3_checkpoint": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+  "interaction_cache": "assets/cnt_text_embeddings.pt",
+  "policy_phase": "oracle",
+  "base_model": "openvla/openvla-7b",
+  "files": [
+    {
+      "path": "slots/object_centric_bwd25_fwd6.safetensors",
+      "bytes": 196170912,
+      "sha256": "fd388c0516365be606d7e275c64d8b7caf06dc982d4c4f5671ea7ce4bcfbcdd7"
+    },
+    {
+      "path": "adapter/adapter_config.json",
+      "bytes": 12660,
+      "sha256": "7cbde456d1bef3a1fbd734bf648acb2d779817543e439984a2c17c15b899506e"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "bytes": 162289576,
+      "sha256": "02bf565a05d9b71a8057b01e4317fa5b649c63b11bbfeaf0ea09adf2089b585a"
+    },
+    {
+      "path": "adapter/added_tokens.json",
+      "bytes": 21,
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    {
+      "path": "adapter/dataset_statistics.json",
+      "bytes": 1994,
+      "sha256": "1e5bbe6b1cff5b334706c82248dc06baaa2c551170c0b38cc5b7d2aecb79a5c2"
+    },
+    {
+      "path": "adapter/object_centric_bwd25_fwd6_actionable.safetensors",
+      "bytes": 958019388,
+      "sha256": "321d496475af7776ff4456894dada62da864c00f446ceabc19aa52ed80faf95c"
+    },
+    {
+      "path": "adapter/preprocessor_config.json",
+      "bytes": 1690,
+      "sha256": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214"
+    },
+    {
+      "path": "adapter/special_tokens_map.json",
+      "bytes": 552,
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    {
+      "path": "adapter/tokenizer.json",
+      "bytes": 1842976,
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    {
+      "path": "adapter/tokenizer.model",
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    {
+      "path": "adapter/tokenizer_config.json",
+      "bytes": 1212,
+      "sha256": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+    },
+    {
+      "path": "assets/cnt_text_embeddings.pt",
+      "bytes": 23199,
+      "sha256": "9e22236d67a4879a66338a1ab4db696170c2e18f515c436227f9c2c83dd65206"
+    }
+  ],
+  "provenance": {
+    "kind": "exact_officially_evaluated_legacy_artifacts",
+    "foundation_revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+    "training_step_unknown": true,
+    "source_protocol_sha256": "222f9269c3f06f8939b77498ad20eba19650be8a0d980faca2b441ab1d8d7a68"
+  }
+}

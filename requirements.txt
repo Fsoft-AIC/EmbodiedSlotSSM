@@ -1,0 +1,46 @@
+# Python 3.10; versions recorded in the environment used for these evaluations.
+torch==2.2.0
+torchvision==0.17.0
+transformers==4.40.1
+tokenizers==0.19.1
+sentencepiece==0.1.99
+accelerate==1.14.0
+peft==0.11.1
+safetensors==0.8.0
+huggingface-hub==0.25.2
+timm==0.9.10
+einops==0.8.2
+numpy==1.26.4
+scipy==1.15.3
+draccus==0.8.0
+h5py==3.16.0
+Pillow==12.3.0
+imageio==2.38.0
+imageio-ffmpeg==0.6.0
+tensorflow==2.15.0
+tensorflow-addons==0.23.0
+tensorflow-datasets==4.9.3
+tensorflow-graphics==2021.12.3
+protobuf==3.20.3
+mujoco==3.1.6
+opencv-python==4.7.0.72
+matplotlib==3.10.9
+tqdm==4.70.0
+wandb==0.16.6
+rich==15.0.0
+json-numpy==2.1.1
+jsonlines==4.0.0
+bddl==1.0.1
+gym==0.25.2
+easydict==1.13
+cloudpickle==3.1.2
+PyYAML==6.0.3
+psutil==7.2.2
+numba==0.66.0
+llvmlite==0.48.0
+trimesh==4.12.2
+PyOpenGL==3.1.10
+glfw==2.10.2
+
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+-e ./dlimp_openvla

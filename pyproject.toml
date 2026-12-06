@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied-slotssm"
+version = "0.2.0"
+description = "EmbodiedSlotSSM training, evaluation, grounding, and correspondence ablation"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prismatic*"]
